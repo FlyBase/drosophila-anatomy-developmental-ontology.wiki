@@ -1,4 +1,4 @@
-# So you want to edit the DAO:
+So you want to edit the DAO:
 
 ## Version control/Continuous Integration
 
