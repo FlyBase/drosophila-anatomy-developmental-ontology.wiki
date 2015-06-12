@@ -1,5 +1,3 @@
-# Guide to querying FlyBase chado for annotations with the anatomy and development ontologies
-
 
 FlyBase is the biggest user of the Drosophila anatomy and Development ontologies.  It maintains very  large sets of annotation of Drosophila phenotypes and of the expression patterns of the gene products of genes and transgenes.  This page is intended as a guide for querying these annotations in the FlyBase CHADO database.
 
