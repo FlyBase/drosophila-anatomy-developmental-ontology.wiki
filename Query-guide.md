@@ -1,4 +1,4 @@
-# Querying the Drosophila anatomy ontology with OWL
+# Querying the DAO with OWL
 
 ## How to query for classes
 
