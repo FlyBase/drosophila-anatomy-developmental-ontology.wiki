@@ -1,4 +1,4 @@
-# Before you edit an OBO file
+
 ## Project notes
 
 The following is advice for co-ordinating major edits.  Ignore this section if you are only making minor changes
