@@ -1,5 +1,3 @@
-# Drosophila anatomy and development ontology - editors manual
-
 Note - this page needs updating - particularly to link to new SOPs
 
 # AIMS
