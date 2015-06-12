@@ -1,9 +1,5 @@
 # Ontology design patterns (ODP) for the DAO
 
-__Table of Contents__
-
-[TOC]
-
 ## Background
 Much of the classification of the Drosophila anatomy ontology is automated.  This automation relies in part on consistent use of design patterns for relationships (axioms) used to formally define classes.
 
