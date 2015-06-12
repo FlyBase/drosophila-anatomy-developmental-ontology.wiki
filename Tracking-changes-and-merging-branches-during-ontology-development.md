@@ -1,13 +1,13 @@
 
 ## Tracking changes to OBO files
 
-[OBO format](obo1.4) has a recommended tight serialisation in which line order and the order of components in lines is strictly specified. This makes tracking changes on OBO files easy: as long as all files are tightly serialised, simply use the diff tool of your choice to compare changes between versions. There are two main options for ensuring tight serialisation: OORT and OBO-Edit.  __WARNING:__If you have hand edited an OBO file, please be careful to ensure that IDs are NOT duplicated prior to re-re-serialising. This will result in merged terms.  Jenkins will check this for you if you commit to the
+[OBO format](http://owlcollab.github.io/oboformat/doc/obo-syntax.html) has a recommended tight serialisation in which line order and the order of components in lines is strictly specified. This makes tracking changes on OBO files easy: as long as all files are tightly serialised, simply use the diff tool of your choice to compare changes between versions. There are two main options for ensuring tight serialisation: OORT and OBO-Edit.  __WARNING:__If you have hand edited an OBO file, please be careful to ensure that IDs are NOT duplicated prior to re-re-serialising. This will result in merged terms.  Jenkins will check this for you if you commit to the
 repository <TEST!> - as OORT will fail if one term has \>1 label.
 
 For changes between subsequently committed versions, a repository diff tool adequate and convenient. When there are larger numbers of changes, it can be useful to use a diff tool that allows individual
 changes to be reverted, such as the one built into emacs.
 
-We also have a script, [obo_def_comp.pl](https://svn.code.sf.net/p/fbbtdv/code/tools/release_and_checking_scripts/releases/obo_def_comp.pl) for tracking changes to comments and definitions between versions.  In addition, Jenkins uses obo_track_new.pl to track obsoletions, merges and changes to names and IDs.
+We also have a script, [obo_def_comp.pl](https://svn.code.sf.net/p/fbbtdv/code/tools/release_and_checking_scripts/releases/obo_def_comp.pl) for tracking changes to comments and definitions between versions. In addition, Jenkins uses obo_track_new.pl to track obsoletions, merges and changes to names and IDs.
 
 ## Merging branched OBO files. 
 
