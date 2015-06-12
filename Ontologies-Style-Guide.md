@@ -1,4 +1,3 @@
-# Ontologies Style Guide
 
 AIM: This document aims to provide style guidance for names, definitions and comments in FlyBase ontologies. For more extensive style guidance, please refer to the [GO curator guide](http://wiki.geneontology.org/index.php/Curator_Guide:_General_Conventions).
 
