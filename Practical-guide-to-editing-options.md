@@ -42,9 +42,6 @@ You will need to be running 64bit Java - most machines do nowadays - and you wil
 
 Add your namespace ID rule, as recorded in the IDspace log,  to the ID management tool.
 
-     img src=ID_manager_OE_1.png alt='OE id management 1'
-     img src=ID_manager_OE_2.png alt='OE id management 2'
-
 ### Editing in OBO-Edit
 
 For a guide to editing in OE - [please see these slides](https://svn.code.sf.net/p/fbbtdv/code/tutorial/docs/OE_guide.pptx)
@@ -86,9 +83,7 @@ Other potentially useful plugins:
 
 ### ID management / New entities
 
-Edit the content of the 'New entity' tab in Preferences. You will need to specify the OBO foundry standard base URL as well as ID prefix and range: 
-
-     img src=ID_manager_Protege.png alt='Protege id management 1'
+Edit the content of the 'New entity' tab in Preferences. You will need to specify the OBO foundry standard base URL as well as ID prefix and range.
 
 ### OBO\<-\>OWL
 
@@ -102,9 +97,7 @@ and to convert back:
 
 ### Gotchas
 
-There is currently limited tooling support to make sure you stay inside OBO expressiveness, although Jenkins checks via OORT will catch a range of problems.  Also, untranslatable axioms end up an OBO header tag, so watch for the appearance of these in diffs when you commit.  Here is an example:
-
-     img src=x.png alt='diff showing untranslatable axioms'
+There is currently limited tooling support to make sure you stay inside OBO expressiveness, although Jenkins checks via OORT will catch a range of problems.  Also, untranslatable axioms end up an OBO header tag, so watch for the appearance of these in diffs when you commit. 
 
 A core set of OBO tags (name, definition, comment) have a cardinality of 1: Any term can have only a single tag.  No such cardinality constraint exists for these when they are translated to OWL annotation property axioms.  However, OWL to OBO translation will fail if you accidentally add multiple labels (OBO name), so these are easy to catch.
 
@@ -146,4 +139,4 @@ Adding these as useful links for those who want to explore.  They have not been 
 
 * [Strix](https://github.com/balhoff/strix) - Scala based scripting on the OWL-API
 * [Tawny-OWL](https://github.com/phillord/tawny-owl) - Complete programmatic environment for building and interacting with OWL ontologies and KBs in Clojure.
-* [Brain](https://github.com/loopasam/Brain/wiki) - facade in JAVA over the OWL-API for working inside EL.  Has ELK built in.  Used underneath VFB.
+* [Brain](https://github.com/loopasam/Brain/wiki) - facade in JAVA over the OWL-API for working inside EL.  Has ELK built in. Used underneath VFB.
