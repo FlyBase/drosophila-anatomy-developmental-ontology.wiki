@@ -11,4 +11,4 @@
 ## Desktop based options
 
 * [OBO-Edit](http://oboedit.org/) Provides sophisticated autocomplete searching along with just about any combinatorial search you can image.  It also has great tree & graph browsing capabilities.  Please use pre-reasoned (-simple) OBO versions of the ontologies.  The latest versions: [anatomy](http://purl.obolibrary.org/fbbt-simple.obo), [development](http://purl.obolibrary.org/fbdv-simple.obo).  
-* [Protege4](http://protege.stanford.edu/) Allows you to take full advantage of the semantics of the ontologies by running DL queries.  See our [Query guide](query_guide) for examples.
+* [Protege4](http://protege.stanford.edu/) Allows you to take full advantage of the semantics of the ontologies by running DL queries.  See our [Query guide](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Query-guide) for examples.
