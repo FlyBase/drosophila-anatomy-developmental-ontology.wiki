@@ -33,13 +33,13 @@ Anatomy ontologies are queryable classifications of anatomical structures. They 
 
 For manual annotation, class and part hierarchies in anatomy ontologies provide terms with a range of specificity, allowing curators to choose an appropriately specific term depending on the information available. Textual definitions of terms, ideally supplemented with images, are important for consistent and accurate manual annotation as term names on their own are frequently ambiguous.
 
-Anatomy ontologies are also used to group annotations in biologically meaningful ways. Typically, this is done by grouping annotations using class and part hierarchies (partonomy). For example, a query for genes expressed in the Drosophila leg could return gene expression annotated with the term middle leg (a subclass of leg) and claw (a part of the leg) as well as with the term leg. The usefulness of such grouping depends, of course, on the accuracy of classification and of assertions about partonomy. More sophisticated groupings can be achieved by taking advantage of ontology semantics expressed in a formal language such as OWL (for example, see [Virtual Fly Brain](http://www.virtualflybrain.org).
+Anatomy ontologies are also used to group annotations in biologically meaningful ways. Typically, this is done by grouping annotations using class and part hierarchies (partonomy). For example, a query for genes expressed in the Drosophila leg could return gene expression annotated with the term middle leg (a subclass of leg) and claw (a part of the leg) as well as with the term leg. The usefulness of such grouping depends, of course, on the accuracy of classification and of assertions about partonomy. More sophisticated groupings can be achieved by taking advantage of ontology semantics expressed in a formal language such as OWL (for example, see [Virtual Fly Brain](http://www.virtualflybrain.org)).
 
 ## OBO and OWL
 
 [OWL 2 Web Ontology Language (OWL2)](http://www.w3.org/TR/owl2-overview/) is a W3C recommendation description logic. Its rigorous definition, web integration and the wide availability of fast reasoners make it a very attractive language to use for ontology building and end use. The [EL profile of OWL2](http://www.w3.org/TR/owl2-profiles/#OWL_2_EL) is particularly attractive as reasoning times scale very well with increasing size and complexity and new, fast reasoners are available that take advantage of this e.g. [elk](https://code.google.com/p/elk-reasoner/).
 
-For various historical and technical reasons, the Drosophila anatomy ontology (DAO) is built and maintained in OBO format. OBO format semantics are defined via translation to OWL in the [OBO 1.4 specification](http://oboformat.googlecode.com/svn/trunk/doc/obo-syntax.html).  The [OWLtools](https://code.google.com/p/owltools/) and [OBOformat](https://code.google.com/p/oboformat/) libraries provide a means to translate between OBO an OWL following this standard.
+For various historical and technical reasons, the Drosophila anatomy ontology (DAO) is built and maintained in OBO format. OBO format semantics are defined via translation to OWL in the [OBO 1.4 specification](http://purl.obolibrary.org/obo/oboformat/spec.html).  The [OWLtools](https://github.com/owlcollab/owltools) and [OBOformat](https://github.com/owlcollab/oboformat) libraries provide a means to translate between OBO an OWL following this standard.
 
 With 2 minor exceptions*, expressiveness of the DAO is currently limited to the [OWL-EL profile](http://www.w3.org/TR/owl2-profiles/#OWL_2_EL), which corresponds approximately to the OWL expressiveness of OBO format - or at least those elements of it with tooling support.
 
@@ -124,7 +124,7 @@ However, some asserted classification will always be necessary as some important
 
 Logically consistent classification is important, but an ontology is only useful (and maintainable) if all humans that interact with it, users, curators and editors, can quickly find the terms they need and understand what they refer to.   This requires clear, unambiguous, human readable definitions.  It also requires extensive addition of synonyms to cope with varied usage.
 
-### non-overlapping classes
+### Non-overlapping classes
 
 Some classes never overlap.  No one thing can be both a process (such as gastrulation) and an object (such as your head). Where we are certain that two classes are non-overlapping, it is useful to add this information to the ontology.  Doing so serves at least a couple of important functions. Firstly, it serves a useful function in error checking.  If, you accidentally assert or infer classification between two classes that you declared can never overlap, a reasoner can tell you.  Secondly, it speeds up reasoning.
 
@@ -141,34 +141,34 @@ IN OWL:
 
 We can and should use the hard work of other ontologists to make structuring our own ontologies easier.  For example, GO maintains a hierarchy of sensory process terms that are perfect for classifying sensory neurons and sensory organs according to their sensory modality.  For this reason, we make extensive use of terms from GO, and increasingly use terms from PATO and CHEBI.
 
-The ontologies we use are constantly evolving.  It is therefore important to regularly update the terms we rely on for classification in our own ontologies.  We have a scripted mechanism for this. For details, please see the [SOP for importing or updating foreign terms](importing_or_updating_foreign_terms.html)
+The ontologies we use are constantly evolving.  It is therefore important to regularly update the terms we rely on for classification in our own ontologies.  We have a scripted mechanism for this. For details, please see the [SOP for importing or updating foreign terms](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/FBbt-import-updates)
 
 ### Relationship of editor version to release versions
 
-The edited version of the anatomy ontology is named fbbt-edit.obo.  At the time of writing, we also maintain a file of OWL axioms (FBbt-ext.owl) that cannot be translated into OBO.  For now at least, this should be used ONLY for adding GCIs with expressiveness limited to the OWL-EL profile.  We also maintain a file of OWL metadata containing details of licensing and authorship (fbbt\_auth\_attrib\_licence.owl). A job running on our [Jenkins Continuous Integration server] adds automated definitions where applicable, knits these three files together, runs various syntax and consistency checks and, if checks are passed, rolls a standard set or release files.  These files include a full OWL version (fbbt-non-classified.owl) and 'simple' OBO version used for loading into FlyBase CHADO (fbbt-simple.obo).  For more details of the various versions available please see the [downloads_guide](download_guide).  For details of where these files live, as well as others used for the release process and official releases, please see the [repository guide](repository_guide). Details of the release process can be found in our [public release SOP](release_SOP).
+The edited version of the anatomy ontology is named fbbt-edit.obo.  At the time of writing, we also maintain a file of OWL axioms (FBbt-ext.owl) that cannot be translated into OBO.  For now at least, this should be used ONLY for adding GCIs with expressiveness limited to the OWL-EL profile.  We also maintain a file of OWL metadata containing details of licensing and authorship (fbbt\_auth\_attrib\_licence.owl). A job running on our [Jenkins Continuous Integration server] adds automated definitions where applicable, knits these three files together, runs various syntax and consistency checks and, if checks are passed, rolls a standard set or release files.  These files include a full OWL version (fbbt-non-classified.owl) and 'simple' OBO version used for loading into FlyBase CHADO (fbbt-simple.obo).  For more details of the various versions available please see the [downloads_guide](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Download-guide).  For details of where these files live, as well as others used for the release process and official releases, please see the [repository guide](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Repository-guide). Details of the release process can be found in our [public release SOP](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Release-SOP).
 
 # Before you edit an OBO file
-Advice and guidelines for co-ordinating large scale work on an OBO ontology can be found [here](before_you_edit). For small scale edits (to one or a few terms), you can ignore this advice.
+Advice and guidelines for co-ordinating large scale work on an OBO ontology can be found [here](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Before-you-edit). For small scale edits (to one or a few terms), you can ignore this advice.
 
 # Naming your term:
 
 **Rules:**
 
 1. All names should be singular nouns.
-2. Names should not be capitalized except where they begin with a proper name (e.g.- Johnston's Organ)
+2. Names should not be capitalised except where they begin with a proper name (e.g.- Johnston's Organ)
 3. Avoid special characters: use only alpha-numeric, space, -, /, apostrophe.
 
 **Advice:**
 
-Bear in mind that users will often encounter terms in isolation.  Long descriptive names (within reason!) are therefore preferable, especially where there is obvious potential for confusion.  For example, calyx (which simply means cup), could refer to a structure in the oviduct or the mushroom body, depending on your field of specialization.  It is therefore better to use 'mushroom body calyx' and 'oviduct calyx' than simply 'calyx' alone.
+Bear in mind that users will often encounter terms in isolation.  Long descriptive names (within reason!) are therefore preferable, especially where there is obvious potential for confusion.  For example, calyx (which simply means cup), could refer to a structure in the oviduct or the mushroom body, depending on your field of specialisation.  It is therefore better to use 'mushroom body calyx' and 'oviduct calyx' than simply 'calyx' alone.
 
-Try to maintain consistent patterns of naming where possible.  However, it may make sense to overide this in order to conform to common usage. For example, 'wing disc' is preferable to 'dorsal mesothoracic disc', despite the fact that 'dorsal prothoracic disc' keeps its latinate name because there is no commonly used, plain english equivalent for it.
+Try to maintain consistent patterns of naming where possible.  However, it may make sense to override this in order to conform to common usage. For example, 'wing disc' is preferable to 'dorsal mesothoracic disc', despite the fact that 'dorsal prothoracic disc' keeps its latinate name because there is no commonly used, plain english equivalent for it.
 
 More advice on naming can be found in the FB ontologies [style guide](Style_Guide_notes.html).  Where this is not sufficient the  OBO naming guide](http://obofoundry.org/wiki/index.php/Naming) or the [GO curator guide](http://wiki.geneontology.org/index.php/Curator_Guide:_General_Conventions) may be useful.
 
 # Definitions:
 
-**AIM:** a reasonably succininct statement about the class allowing curators/users to easily distinguish it from other, similar classes and which captures key points of interest about that class with links to the literature. It should capture assertions made in the formal part of the definition (the relationships) as closely as possible without becoming stilted and difficult to read. 
+**AIM:** a reasonably succinct statement about the class allowing curators/users to easily distinguish it from other, similar classes and which captures key points of interest about that class with links to the literature. It should capture assertions made in the formal part of the definition (the relationships) as closely as possible without becoming stilted and difficult to read. 
 
 ## Basic definition structure:
 
@@ -182,8 +182,8 @@ Definitions should consist of assertions about a class. They should NOT include 
 
     e.g.-
     - name: ab1
-    - def: A large, olfactory basiconinic sensillum of the 3rd antennal segment.
-    - comment: This class of sensillum has been shown by direct electrophysiological assay to be excited by various odors (Reeve et al., 2005).
+    - def: A large, olfactory basiconic sensillum of the 3rd antennal segment.
+    - comment: This class of sensillum has been shown by direct electrophysiological assay to be excited by various odours (Reeve et al., 2005).
 
 As far as possible, all assertions about a class made in a definition should be referenced (see defDBxref section below for syntax).  If different references are used for different aspects of the definition, then include references in the text as you would for any piece of scientific writing. To do this, use the first part of a miniref in brackets, e.g.: (Reeve, 2009), (Reeve and Ashburner, 2009),  (Reeve et al., 2009).
 
@@ -196,15 +196,13 @@ e.g.- Yorozu et al., 2009, identify tonically activated....
 It is difficult to specify, _a priori_, what assertions should be included in a textual definition. Here are a few guidelines:
 
 - **DO:** Make sure your definition is consistent with that of superclasses^.
-- **DO:** Make sure your textual defintion includes the information that is recorded in direct formal relationships to the class.
+- **DO:** Make sure your textual definition includes the information that is recorded in direct formal relationships to the class.
 - **Avoid:** assertions about structures that are not part of the structure being described except where they pertain to some direct relationship with the structure being described (e.g. connected or adjacent to).  
 - **Avoid:** including details that could better be included in terms referring to subtypes or subparts of the structure.
-- **DO NOT:** Information about what happens in mutant backgrounds.  For example, do not use a differentium of the form : 'that is lost in glass mutant animals' 
+- **DO NOT:** Information about what happens in mutant backgrounds. For example, do not use a differentium of the form : 'that is lost in glass mutant animals' 
 - **Limit:** Information that applies to only some members of the class.  This should only be used sparingly.  Where it is added to the definition, it should be made clear that it does not apply to all members of the class.
 - **If at all possible:** avoid using gene expression as a differentium.
 - **Avoid:** extensive repetition of assertions made in superclass term definitions^ unless providing direct evidence for class membership.
-
-^Superclass term definitions can be accessed rapidly using the script: [full\_def\_reporter.pl](https://cedar.bio.indiana.edu/svn/repos/ontologies/code/trunk/full_def_reporter.pl)  (requires GO::Parser to be installed from CPAN).
 
 ### References for definitions and synonyms
 
@@ -228,20 +226,18 @@ Sometimes a single term is used in the literature with multiple meanings.  In su
 Comments on potential term merges or splits for which sufficient evidence is not yet available.  Such comments should include references.
 
 ## Synonyms:
-Extensive addition of synonyms helps searching.  Add as many as you like.  Use references for these where possible. Use you judgment in assigning a category to your synonym, e.g.- broad, narrow, exact, related.  These are deliberatly kept vague as they function as a bridge from ontology to language. 
+Extensive addition of synonyms helps searching.  Add as many as you like.  Use references for these where possible. Use you judgment in assigning a category to your synonym, e.g.- broad, narrow, exact, related.  These are deliberately kept vague as they function as a bridge from ontology to language. 
 
 # Asserting classification
-
-
 In order to keep the ontology maintainable, asserted classification should be limited where possible.  Ideally, all terms will have only a single asserted parent - either in a regular relationship (SubClassOf/is\_a) or as Genus in an EquivalentClass/intersection.  Given the presence of suitable defined classes and sufficient relationships for the term you are making, additional classification can be inferred automatically using a reasoner.
 
-However, as we are limited in what types of classification we are able to infer, you may need to assert multiple parents: 2 is\_a parents are acceptable.  If you absolutely must assert 3 is\_a parents, then you should add a job to the task list (/repositories/notes/FBbt\_general\_issues.org ) with a suggestion for which of the asserted classifications are good candidates for formalising for inferred classification.
+However, as we are limited in what types of classification we are able to infer, you may need to assert multiple parents: 2 is\_a parents are acceptable.  If you absolutely must assert 3 is\_a parents, then you should make a note with a suggestion for which of the asserted classifications are good candidates for formalising for inferred classification.
 
 Inference of classification requires suitable defined classes to be present so that classification can occur automatically on the basis of properties (relationships) your class has. The next section deals with how to make these.
 
 # defined classes - Necessary and sufficient definitions:
 
-You can limit asserted classification using defined classes (sometimes called cross-products (XPs), genus and differentia definitions, equivalent class or intersections).  These terms have definitions  that specify complete necessary and sufficient conditions for membership of a class. As a result, a reasoner can auto-classify the ontology by searching for terms that fulfill these conditions.
+You can limit asserted classification using defined classes (sometimes called cross-products (XPs), genus and differentia definitions, equivalent class or intersections).  These terms have definitions  that specify complete necessary and sufficient conditions for membership of a class. As a result, a reasoner can auto-classify the ontology by searching for terms that fulfil these conditions.
 
 XP definitions approximate to the plain English sentence: Any X that (is) rel some Y [and (is) rel some Z...]. X is referred to as the Genus.  Each clause following it (that rel some Y) is a differentium. Each XP definition can have 1-many differentia.
 
@@ -302,8 +298,8 @@ The next time the import script is run, the appropriate related terms will be im
 (note: testing in P4 may be quicker; it may be more efficient to add a few such classes before checking the results.)
 
 1. Re-run the reasoner.
-2. check classifications in grah viewer
-3. check classificaiton via the search tab: Select terms that [have] a [Name] that [Contains] <blah> om [Ancestor] that can be reached via [is_a]
+2. check classifications in graph viewer
+3. check classification via the search tab: Select terms that [have] a [Name] that [Contains] <blah> om [Ancestor] that can be reached via [is_a]
 
 ## Making new defined classes in Protege 4
 (Currently, this should only be done for testing purposes as there is, as yet, no safe roundtripping between OBO and OWL2 )
@@ -316,7 +312,7 @@ The next time the import script is run, the appropriate related terms will be im
 
 ## Textual definitions of terms with XP definitions
 
-As part of the release cycle, these terms get auto-generated text defintions. For example, the above example would get the automatic definition: "Any sense organ that is part of some antenna."
+As part of the release cycle, these terms get auto-generated text definitions. For example, the above example would get the automatic definition: "Any sense organ that is part of some antenna."
 
 However, in some cases it can be useful to add more detail and/or to add references.  To add references alone, without any definition, use '.' for the def.  The term will still get an autodef in addition to the references added.  However, if you add more than this to the definition, the auto-def will not be added.  In this case, some part of the manually added definition should convey the same meaning as the auto-def would have done.
 
@@ -327,16 +323,16 @@ Render in OBO-Edit with:
 
 In Protege 4, the presence of an equivalent class definition is indicated by '≡'
 
-# Patterns of generalization
+# Patterns of generalisation
 
 Ontologies are good at capturing generalisations, e.g.- all trichoid sensilla are mechanosensory.  But broad generalisations are dangerous, as they often have exceptions. So, be wary of capturing broad generalisations, especially where direct evidence for them is not presented. Such generalisations are frequently found in text books, reviews, or the introductions to papers.
 
-The safest approach is to keep generalizations as specific as possible and to use an ontology reasoner to classify. However, high level generalizations are more efficient. We can use them to add large amounts of useful information simply by adding a single axiom to a general class.  It may also be the case that the published evidence says nothing about specific subclasses, so it makes more sense (to both users of the ontology and subsequent editors) to attach an assertion and the evidence and references for it, to a general term.
+The safest approach is to keep generalisations as specific as possible and to use an ontology reasoner to classify. However, high level generalisations are more efficient. We can use them to add large amounts of useful information simply by adding a single axiom to a general class.  It may also be the case that the published evidence says nothing about specific subclasses, so it makes more sense (to both users of the ontology and subsequent editors) to attach an assertion and the evidence and references for it, to a general term.
 
 When choosing to add a general assertion to the ontology you should ask:
 How good is the evidence? Is it necessary to identify all members of the class in order for this generalisation to be safe?  If so, are we certain that all members of the class being generalised about have been identified (e.g.- it is possible to identify all members of a clone descending from a specific neuroblast but relying only on enhancer traps markers for a particular class can be easily miss some (e.g.- see various papers on Antennal lobe Projection Neurons).
 
-If you choose to capture a broad generalization, then
+If you choose to capture a broad generalisation, then
 
 a. you should state that generalisation clearly and unambiguously in the textual definition along with a reference for its origin.
 b. Where possible, you should include a brief summary of the evidence for the assertion in the comment field.
@@ -404,12 +400,7 @@ OBO:
 * intersection_of: develops_from ventral PN neuroblast
 * relationship: axon_innervates lateral horn
 
-OBO-Edit and Protege 4 currently have no direct way to track or search for terms with definitions of this form.  To get around this, use the following script to add the subset tag 'hidden_assertion' to all such classes (also removes tag from classes to which it doesn't apply):
-
-[hidden_assertion_tracker.pl](hidden_assertion_tracker.pl)
- 
-(check the perldoc for details of usage)
-
+OBO-Edit and Protege 4 currently have no direct way to track or search for terms with definitions of this form. 
 The following can then be used to search for or render these in OBO-Edit
 
 Select terms that \[have\] a \[Subset\] that \[contains\] the value \{hidden\_assertion\}
@@ -429,16 +420,13 @@ In editing the anatomy ontology, you will frequently come across terms whose ori
 
 - What definitions and references does it have?
 - What definitions and references do its supertypes have?
-(use [full_def_reporter.pl](full_def_reporter.pl) (requires GO::Perl))
-
 - What assertions are made in the ontology about this term?
 
 Find this by checking the superclasses and inferred anonymous superclasses panel in Protege 4 (make sure you run the reasoner first.)
 
 ### Checking references in ancient archival versions of the ontology
 
-References that appear to have been lost in the mists of some ancient file format conversion can be viewed here:
-file:/repositories/OC\_SVN/documentation/ancient\_versions_FBbt/
+References that appear to have been lost in the mists of some ancient file format conversion can be viewed [here](https://sourceforge.net/p/fbbtdv/code/HEAD/tree/fbbt/releases/prehistory/)
 
 This referencing is unfortunately not good enough to import wholesale, but can provide useful clues to the original intentions behind making the term.
 
@@ -448,18 +436,15 @@ The following scripts find details of annotation with one or more terms provided
 
 To find all references where input term(s) have been used in curation:
 
-    annotation_ref_finder.pl <path to modules.cfg>*
+    annotation_ref_finder.pl <path to modules.cfg>
     
 To get get free text descriptions of phenotypes for a given cvterm: 
 
-    phen_desc_by_cvterm.pl -a  <path to modules.cfg>*
+    phen_desc_by_cvterm.pl -a  <path to modules.cfg>
     
 To get detailed information on expression curation for a given ref or list of references:
 
-    ex_hack.pl <path to modules.cfg>*
-
-
-\* On durian and kumquat, use ~/modules.cfg
+    ex_hack.pl <path to modules.cfg>
 
 #### ** STDIN examples: 
 
@@ -471,7 +456,7 @@ To get detailed information on expression curation for a given ref or list of re
 
     cat \<file\_path\> | ... 
     
-3. DL query results list (requires reasoner to be intialised - see below):
+3. DL query results list (requires reasoner to be initialised - see below):
 
     (a) Initialise reasoner first:
     
@@ -493,7 +478,7 @@ It is not uncommon for the meaning of an existing term to be ambiguous.  In part
 
 What do we do in such cases?
 
-In some cases, we may want to retrofit the existing data in chado to be consistent with the ontology.  However, it is also worth bearing in mind that others use our ontologies - particularly the anatomy ontology - for annotation we have no power to change.  There are at least a couple of possible solutions:
+In some cases, we may want to retrofit the existing data in Chado to be consistent with the ontology.  However, it is also worth bearing in mind that others use our ontologies - particularly the anatomy ontology - for annotation we have no power to change.  There are at least a couple of possible solutions:
 
 1. Make replacement terms, one for each meaning and obsolete the mis-used term, adding a comment about the choice of replacements.
 
