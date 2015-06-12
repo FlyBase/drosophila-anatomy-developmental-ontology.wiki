@@ -1,4 +1,3 @@
-# Tracking changes and merging files during ontology development
 
 ## Tracking changes to OBO files
 
