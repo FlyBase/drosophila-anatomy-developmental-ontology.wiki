@@ -1,6 +1,4 @@
-# Relations used in the Drosophila Anatomy Ontology
-
-This document gives a brief description of each relation (object property) used in the DAO.  It is entirely possible that this document is out-of-date. For official documentation of relations, you should click the hyperlinks on this page, which resolve to object properties in the relations ontology (ro.owl), or access [ro.owl](http://purl.obolibrary.org/obo/ro.owl) directly.
+This document gives a brief description of each relation (object property) used in the Drosophila Anatomy Ontology (DAO).  It is entirely possible that this document is out-of-date. For official documentation of relations, you should click the hyperlinks on this page, which resolve to object properties in the relations ontology (ro.owl), or access [ro.owl](http://purl.obolibrary.org/obo/ro.owl) directly.
 
 ## Mereology 
 
