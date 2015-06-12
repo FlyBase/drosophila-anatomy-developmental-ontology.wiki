@@ -24,7 +24,7 @@ Note - this page needs updating - particularly to link to new SOPs
     - It is very easy to build tangled, unmaintainable ontology structures and very difficult to untangle the results if you do.
         - to avoid tangle, maximise the proportion of classification that is inferred. 
         - to make work easier for future editors, add good written definitions, references, comments and extensive synonyms.
-        - Use and document [ontology design patterns](ontology_design_patterns)
+        - Use and document [ontology design patterns](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Ontology-design-patterns)
 
 
 # Introduction to anatomy ontologies
