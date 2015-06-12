@@ -7,7 +7,7 @@ Note - releases are always made from the trunk and use the relevant Jenkins job 
 
  Prior to making a release:
  
-1. [Update external ontologies](update_imports)
+1. [Update external ontologies](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/FBbt-import-updates)
 2. Fix anything causing Jenkins to fail.  The cause of a build failure should be apparent from the very chatty console output of the build.
    i. Work through all name and ID changes described in obo\_track\_out.txt. (Note, dropped IDs will cause a build fail with error "Dropped IDs!")
    ii. Are there any name obsolete terms for which no replacement has been suggested?  - Please fix __ALL__ of these
