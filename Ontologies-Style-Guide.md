@@ -2,7 +2,7 @@
 AIM: This document aims to provide style guidance for names, definitions and comments in FlyBase ontologies. For more extensive style guidance, please refer to the [GO curator guide](http://wiki.geneontology.org/index.php/Curator_Guide:_General_Conventions).
 
 -------
-## General points.
+## General points
 
 - Aim to be reasonably descriptive, even at the risk of some verbal redundancy
 - Where there are differences in the accepted spelling between English and US usage, use the US form, e.g.  polymerizing, signaling, rather than polymerising, signalling.
