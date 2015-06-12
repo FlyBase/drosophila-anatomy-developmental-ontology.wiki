@@ -2,14 +2,13 @@
 
 ## How to query for classes
 
-If you only need classes, all of these queries can be run most efficiently on the relaxed version of the ontology (see [download guide](download_guide)) using Protege 4 with the [FaCT++](https://code.google.com/p/factplusplus/) or [JFACT](https://sourceforge.net/projects/jfact/) reasoner.
+If you only need classes, all of these queries can be run most efficiently on the relaxed version of the ontology (see [download guide](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Download-guide)) using Protege 4 with the [FaCT++](https://code.google.com/p/factplusplus/) or [JFACT](https://sourceforge.net/projects/jfact/) reasoner.
 
 ## How to query for individuals
 
 If you wish to query over large numbers of individual (e.g. [the VFB image annotation set](https://sourceforge.net/p/fbbtdv/code/HEAD/tree/fbbt/trunk/individuals/VFB/)), then the only reasoner that will cope is the [elk reasoner](https://code.google.com/p/elk-reasoner/).  At the time of writing, queries with elk require rolling named probe classes and asserting these to be equivalent to the query class expression.  However, this may change with newer versions of elk.
 
 ## Query examples
-
 
 ### Queries for neurons
 
