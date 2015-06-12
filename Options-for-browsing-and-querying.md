@@ -1,4 +1,3 @@
-# Options for Browsing and querying the ontologies
 
 ## Web-based options
 
