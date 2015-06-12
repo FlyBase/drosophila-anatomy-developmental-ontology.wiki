@@ -23,7 +23,7 @@ Note - releases are always made from the trunk and use the relevant Jenkins job 
            svn cat -r<number> /path/to/repo/fbbt-edit.obo > /path/to/desktop/fbbt-edit_r<number>.obo
 
     iii. Compare to the current one in trunk/fbbt-edit.obo, going through every change.
-5. [Spell check](spell_check)
+5. [Spell check](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Spell-check)
 6. Manually edit the OBO file to update the header:
      i. data-version should be changed to the current date as YYYY-MM-DD.  If there are 2 releases in a day, append an 'a' to this, a 'b' if there are 3 etc.
      ii. Update the remark text to include the data-versions and date-stamps of external ontologies whose terms have been imported.
