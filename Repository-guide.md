@@ -16,7 +16,6 @@ fbdv and fbbt have essentially identical file structure underneath.  The followi
         fbbt-simple.obo                # latest official fbbt-simple.obo
         fbbt-non-classified.owl        # latest official fbbt-non-classified.owl
         ...
-        latest/                        # Folder of all latest (will probably ditch this)
         YYYY-MM-DD/                    # Dated release version
     src/
         trunk/
