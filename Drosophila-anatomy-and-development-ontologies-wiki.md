@@ -34,12 +34,13 @@ We encourage anybody who uses these ontologies, either directly or via the resou
  * [Ontology editors manual](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Editors-manual)
      * [Before you edit](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Before-you-edit)
      * [Ontology design patterns](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Ontology-design-patterns)
-     * [Practical guide to editing options](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Practical-guide-to-editing-options)
      * [Ontologies Style Guide](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Ontologies-Style-Guide)
+     * [Practical guide to editing options](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Practical-guide-to-editing-options)
      * [Tracking changes and merging branches during ontology development](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Tracking-changes-and-merging-branches-during-ontology-development)
  * [Ontology release SOP](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Release-SOP)
-     * [Spell check](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Spell-check)
      * [FBbt import updates](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/FBbt-import-updates)
+     * [Spell check](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Spell-check)
+     
 
 ## Funding
 
