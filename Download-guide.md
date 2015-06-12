@@ -1,4 +1,3 @@
-# Download Guide
 
 The Drosophila anatomy and development ontologies are released under Creative Commons license [CC-BY 3.0](http://creativecommons.org/licenses/by/3.0/)
 
