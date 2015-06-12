@@ -24,7 +24,7 @@ SubClassOf, EquivalentTo, SubPropertyOf, DisjointWith, domain, range  + Property
 
 If you are not familiar with these, good places to start learning include the [OWL2 Primer](http://www.w3.org/TR/owl2-primer/) and [these tutorial slides](http://www.slideshare.net/dosumis/from-obo-to-owl-a-primer).
 
-This doc is intended as a repository for patterns of definitions used in auto-classifications.  For a straighforward outline of the meaning and use of relations themselves, please see the [DAO relations](DAO_relations) doc.
+This doc is intended as a repository for patterns of definitions used in auto-classifications.  For a straighforward outline of the meaning and use of relations themselves, please see the [DAO relations](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/DAO-relations) doc.
 
 <!--- ## Object Property (relation) patterns
 
@@ -53,7 +53,7 @@ We prefer direct assertions - see editors manual for why, but recognise that it 
 
 ## [When to make EquivalentClass assertions](id:when-to-make-equivalent-class-assertions)
 
-Care must be take not to use Equivalent Class assertions too liberally.  You should be satisfied that all automatic classifications that result would make sense (or at least be justifiable) to a biologist and would cover most cases of usage with as few edge cases as possible (but note that, except in trivially justificable cases, some edge cases are almost inevitable!).  
+Care must be take not to use Equivalent Class assertions too liberally.  You should be satisfied that all automatic classifications that result would make sense (or at least be justifiable) to a biologist and would cover most cases of usage with as few edge cases as possible (but note that, except in trivially justifiable cases, some edge cases are almost inevitable!).  
 
 There are many cases where justifying the use of Equivalent Class assertions is trivial.  They should be used in all such cases - even for leaf nodes, as they can be used to roll [automated definitions](autodef) and may also be useful for [classifying individuals](VFB_ind).
 
@@ -106,10 +106,7 @@ We define superclasses that
 
  * 'auditory sensory neuron' _EquivalentTo_ neuron _that_ __capable\_of\_part\_of__ _some 'sensory perception of sound'_
  
-This drives auto-classification such as that shown in the following figure:
-
-
-[[img src=sensory_modality_autoclass.png alt='sensory modality autoclassification']]
+This drives auto-classification such as that shown in the following [figure](http://www.jbiomedsem.com/content/4/1/32/figure/F2):
 
 
 ### [Assertions about secretion of hormones/neurotransmitters](id:assertions-about-secretion-of-hormones/neurotransmitters)
@@ -151,14 +148,14 @@ For neuronal lineages it is important to make terms for both the class of neuron
      * _SubClassOf_ ['neuroblast lineage clone'](http://purl.obolibrary.org/obo/FBbt_00007683)
      * _SubClassOf_ __develops\_from__ _some_ 'ALad1 neuroblast'
      
-Unlike neuron lineage classes, we can use clone classes to record localisation (and with the right data, location of pre-vs post-synaptic terminals). This is clearly illustrated by display and querying og these terms on VFB  [ALad1 lineage neuron](http://www.virtualflybrain.org/site/tools/anatomy_finder/index.htm?id=FBbt_00050096) [adult ALad1 lineage clone](http://www.virtualflybrain.org/site/tools/anatomy_finder/index.htm?id=FBbt:00050095))
+Unlike neuron lineage classes, we can use clone classes to record localisation (and with the right data, location of pre-vs post-synaptic terminals). This is clearly illustrated by display and querying of these terms on VFB  [ALad1 lineage neuron](http://www.virtualflybrain.org/site/tools/anatomy_finder/index.htm?id=FBbt_00050096) [adult ALad1 lineage clone](http://www.virtualflybrain.org/site/tools/anatomy_finder/index.htm?id=FBbt:00050095))
 
 It is also possible to do something similar for subclusters of complete lineage clones, for example, to make class terms for lineage clones consisting of all of the neurons from some specific lineage that express some key gene, such as fruitless and also for similarly defined neurons.
 
 The problem we face here, is how to avoid bloating the ontology: it seems ridiculous to always make two classes in such cases.  We suggest the following rules of thumb to limit bloat:
 
 (i) For highly heterogeneous groups of neurons with a common lineage, make a clone term only.
-(ii) For largely homogeneous groups of neurons with a common lineage, make a nueronal lineage class term only.
+(ii) For largely homogeneous groups of neurons with a common lineage, make a neuronal lineage class term only.
 
 # [Embryonic/larval musculature](id:embryonic/larval-musculature)
 
@@ -178,7 +175,7 @@ We also classify muscles automatically according to which nerve innervates them.
 
 ### [Embryonic/larval motor neurons](id:embryonic/larval-motor-neurons)
 
-For motor neuron classes, we use the traditional, morphology-based names for 'segment neutral classes' defined at least partly by lineage.  So, for example. For A2-7, following Landgraf () we name and classify these motor neurons according to the muscles they synapse to. Classification under 
+For motor neuron classes, we use the traditional, morphology-based names for 'segment neutral classes' defined at least partly by lineage.  So, for example. For A2-7, following [Landgraf et al., 1997](http://www.jneurosci.org/content/17/24/9642.long) we name and classify these motor neurons according to the muscles they synapse to. 
 
 We autoclassify motor neurons by segment (according to their soma-location), by their lineage, by the nerves they fasciculate with (see above) and by the types of synapses they form, recorded using a special set of relations:
 
