@@ -4,7 +4,7 @@ So you want to edit the DAO:
 
 You will need an account on the [anatomy and development ontology SVN](https://sourceforge.net/p/fbbtdv/code/) and a dedicated svn branch ([see repository guide](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Repository-guide)). This should simply be an svn cp of the trunk, which will bring with it both the ontologies dir and the tools directory used for running Jenkins jobs.
 
-You will also need a [Jenkins](https://heidi.gen.cam.ac.uk:8443/) Job for your new branch. This should be made by cloning the [FBbt_trunk job](https://heidi.gen.cam.ac.uk:8443/view/FBbt_SF/job/FBbt_SF_trunk/) and redirecting the repo checkout to your branch.  This job will run a range of tests and roll a variety of OBO and OWL versions every time you commit to the repo.
+You will also need a [Jenkins](https://heidi.gen.cam.ac.uk:8443/) Job for your new branch. This should be made by cloning the [FBbt_trunk job](https://heidi.gen.cam.ac.uk:8443/view/FBbt_SF/job/FBbt_SF_trunk/) and redirecting the repo checkout to your branch. This job will run a range of tests and roll a variety of OBO and OWL versions every time you commit to the repo.
 
 The master version of the DAO lives in almost entirely in OBO format in a file called [fbbt-edit.obo](https://svn.code.sf.net/p/fbbtdv/code/fbbt/src/trunk/ontologies/fbbt-edit.obo). For most purposes this should be the only file you edit. However, we do keep a small amount of content in OWL:  A file of GCIs declaring disjointness between anonymous classes, [fbbt-ext.owl](https://svn.code.sf.net/p/fbbtdv/code/fbbt/src/trunk/ontologies/fbbt-ext.owl), is used to add consistency checks.  An additional file of annotation axioms on the ontology ,[fbbt_auth_attrib_licence.owl](https://svn.code.sf.net/p/fbbtdv/code/fbbt/src/trunk/ontologies/fbbt_auth_attrib_licence.owl) contains information about authorship, licensing and attribution. Ontology editors are referred to in this file via their [ORCID](http://orcid.org/). Please add yours to this if you edit the ontology.
 
@@ -14,7 +14,7 @@ Whatever editing strategy you use, you should view and test the results in Prote
 
 Jenkins will convert between OBO and OWL for you, but it can also be useful to have software for converting between OBO and OWL installed locally (this is essential if you plan to use Protege for editing).
 
-OORT and OBO to OWL conversion GUIs can be obtained from the [OWLtools download page](https://code.google.com/p/owltools/downloads/list). For easy command-line conversion between OBO and OWL [follow these instructions](https://code.google.com/p/oboformat/#Command_Line_Usage). To run OORT and OWLtools from the command line, checkout the [owltools repo](https://code.google.com/p/owltools/source/checkout) and follow the README instructions to compile using Maven. 
+OORT and OBO to OWL conversion GUIs can be obtained from the [OWLtools download page](https://github.com/owlcollab/owltools). For easy command-line conversion between OBO and OWL [follow these instructions](https://github.com/oboformat/oboformat). To run OORT and OWLtools from the command line, checkout the [owltools repo](https://github.com/owlcollab/owltools) and follow the README instructions to compile using Maven. 
 
 ## ID management
 
