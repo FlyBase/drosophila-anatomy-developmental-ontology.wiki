@@ -1,4 +1,3 @@
-# Ontology design patterns (ODP) for the DAO
 
 ##Table of contents
 * [Background](#background)
