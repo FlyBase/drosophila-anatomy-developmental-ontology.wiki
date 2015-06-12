@@ -29,7 +29,7 @@ Note - this page needs updating - particularly to link to new SOPs
 
 # Introduction to anatomy ontologies
 
-Anatomy ontologies are queryable classifications of anatomical structures. They are commonly used by bioinformatics resources to provide controlled vocabularies for annotating a range of entities (such as research papers, genes and genotypes). Typically curation is done manually and consists of assertions about phenotypes and expression patterns, but many other types of assertion are possible and ontologies are also used in conjunction with text mining to automatically annotate mentions in text
+Anatomy ontologies are queryable classifications of anatomical structures. They are commonly used by bioinformatics resources to provide controlled vocabularies for annotating a range of entities (such as research papers, genes and genotypes). Typically curation is done manually and consists of assertions about phenotypes and expression patterns, but many other types of assertion are possible and ontologies are also used in conjunction with text mining to automatically annotate mentions in text.
 
 For manual annotation, class and part hierarchies in anatomy ontologies provide terms with a range of specificity, allowing curators to choose an appropriately specific term depending on the information available. Textual definitions of terms, ideally supplemented with images, are important for consistent and accurate manual annotation as term names on their own are frequently ambiguous.
 
