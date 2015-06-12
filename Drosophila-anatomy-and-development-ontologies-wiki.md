@@ -21,21 +21,25 @@ We encourage anybody who uses these ontologies, either directly or via the resou
  1. _Milyaev N., Osumi-Sutherland D., Reeve S., Burton N., Baldock R.A., Armstrong J.D._ (2012) The Virtual Fly Brain Browser and Query Interface. [Bioinformatics __28__(3): 411-415](http://dx.doi.org/10.1093/bioinformatics/btr677)
  1. _Grumbling G., Strelets V., The FlyBase Consortium_ (2006) FlyBase: anatomical data, images and queries [Nucleic Acids Res. __34__(Database issue): D484–D488](http://dx.doi.org/10.1093/nar/gkj068)
 
-
-
 ## Table of contents
 
- * [Downloads page - with guide to different release versions](download_guide)
- * [Attribution](Attribution)
- * [Annotate your data](Annotate_your_data)
- * [Options for browsing, searching and querying the ontologies](options_for_browsing_and_querying/) 
- * [OWL Query guide](query_guide)
- * [Querying CHADO for data annotated with anatomy and dev ontologies](FlyBase_Chado_query_guide)
- * [Repository guide](repository_guide)
- * [Ontology editors manual](editors_manual)
-     * [Ontology design patterns](odp)
-     * [A practical guide to editing options](DAO_editing_options)
- * [Ontology release SOP](release_SOP)
+ * [Downloads page - with guide to different release versions](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Download-guide)
+ * [Attribution](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Attribution)
+ * [Annotate your data](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Annotate-your-data)
+ * [Options for browsing, searching and querying the ontologies](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Options-for-browsing-and-querying) 
+      * [OWL Query guide](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Query-guide)
+      * [Querying CHADO for data annotated with anatomy and dev ontologies](FlyBase_Chado_query_guide)
+ * [Repository guide](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Repository-guide)
+ * [DAO relations](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/DAO-relations)
+ * [Ontology editors manual](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Editors-manual)
+     * [Before you edit](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Before-you-edit)
+     * [Ontology design patterns](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Ontology-design-patterns)
+     * [Practical guide to editing options](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Practical-guide-to-editing-options)
+     * [Ontologies Style Guide](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Ontologies-Style-Guide)
+     * [Tracking changes and merging branches during ontology development](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Tracking-changes-and-merging-branches-during-ontology-development)
+ * [Ontology release SOP](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Release-SOP)
+     * [Spell check](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Spell-check)
+     * [FBbt import updates](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/FBbt-import-updates)
 
 ## Funding
 
