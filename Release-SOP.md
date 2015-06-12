@@ -1,6 +1,5 @@
-# Ontology release SOP
 
-The Drosophila anatomy ontology (fbbt) is used here as an example.  Apart from directories, the steps here are identical for fbdv. Releases take advantage of the [Flybase Ontologies Jenkins server](https://kyala.gen.cam.ac.uk:8443/).
+The Drosophila anatomy ontology (fbbt) is used here as an example.  Apart from directories, the steps here are identical for fbdv. Releases take advantage of the [Flybase Ontologies Jenkins server](https://heidi.gen.cam.ac.uk:8443/).
 
 ## Preparing for a release
 
