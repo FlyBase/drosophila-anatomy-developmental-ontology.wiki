@@ -12,8 +12,7 @@ TBA
 
 ## Phenotype queries
 
-~~~~~~
-:::sql
+~~~~~~.sql
 
 -- genotype (as text string only) to phenotype anatomy
 SELECT g.uniquename as genotype, acv.name as aname, adb.name obs_id, adbx.accession as obs_acc
