@@ -27,7 +27,8 @@ AND c.name != 'unspecified'; -- Note - this is not strictly necessary given the 
 
 
 -- pub + feature to phenotype_anatomy (note pretty straighforward to pull out pubmed id for refs where present)
-SELECT pub.uniquename, pub.miniref, f.name as fname, f.uniquename as feature_id, acv.name as aname, adb.name obs_id, adbx.accession as obs_acc
+SELECT pub.uniquename, pub.miniref, f.name as fname, f.uniquename as feature_id, 
+acv.name as aname, adb.name obs_id, adbx.accession as obs_acc
 FROM cvterm acv 
 JOIN phenotype p on (acv.cvterm_id = p.observable_id)
 JOIN phenstatement ps on (ps.phenotype_id=p.phenotype_id)
@@ -50,7 +51,8 @@ TBA
 
 ~~~~~~
 :::sql
-SELECT fbbt.name as anatomy, db.name, dbx.accession, gene.name AS gene_name, gene.uniquename as fbgn, pub.miniref, pub.uniquename AS fbrf  -- Drop last 2 if you don't care about pubs
+SELECT fbbt.name as anatomy, db.name, dbx.accession, gene.name AS gene_name, 
+gene.uniquename as fbgn, pub.miniref, pub.uniquename AS fbrf  -- Drop last 2 if you don't care about pubs
 FROM feature_expression fe
 JOIN expression_cvterm ec ON (ec.expression_id=fe.expression_id)
 JOIN cvterm fbbt ON (ec.cvterm_id=fbbt.cvterm_id)
