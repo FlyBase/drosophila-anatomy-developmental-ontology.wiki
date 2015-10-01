@@ -6,7 +6,7 @@ If you only need classes, all of these queries can be run most efficiently on th
 
 ## How to query for individuals
 
-If you wish to query over large numbers of individual (e.g. [the VFB image annotation set](https://sourceforge.net/p/fbbtdv/code/HEAD/tree/fbbt/trunk/individuals/VFB/)), then the only reasoner that will cope is the [elk reasoner](https://code.google.com/p/elk-reasoner/).  At the time of writing, queries with elk require rolling named probe classes and asserting these to be equivalent to the query class expression.  However, this may change with newer versions of elk.
+If you wish to query over large numbers of individual (e.g. [the VFB image annotation set](https://sourceforge.net/p/fbbtdv/code/HEAD/tree/fbbt/trunk/individuals/VFB/)), then the only reasoner that will cope is the [elk reasoner](https://code.google.com/p/elk-reasoner/).
 
 ## Query examples
 
