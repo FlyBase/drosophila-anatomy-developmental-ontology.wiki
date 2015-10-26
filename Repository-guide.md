@@ -2,7 +2,7 @@
 
 ## Repository structure
 
-Repo root (as http) is https://svn.code.sf.net/p/fbbtdv/code/  (although will work as plain http also)
+Repo root (as http) is https://github.com/FlyBase/drosophila-anatomy-developmental-ontology  (although will work as plain http also)
 
 There are three branches off the root:
 
@@ -31,7 +31,7 @@ fbdv and fbbt have essentially identical file structure underneath.  The followi
 
 The versions immediately under /releases are the latest.  
 
-Following the usual convention - the entire structure under trunk should be (svn) copied to make branches or tags.
+Following the usual convention - the entire structure under trunk should be (git) copied to make branches or tags.
 
 
 ### Build (fbbt_Jenkins.sh)
@@ -49,7 +49,7 @@ To update the live version, you need to rename and save the resulting file from 
 ([PURL admin](http://purl.obolibrary.org/))
 
 http://purl.obolibrary.org/obo/fbbt/ is set to a partial redirect\* to:
-http://svn.code.sf.net/p/fbbtdv/code/fbbt/
+https://raw.githubusercontent.com/FlyBase/drosophila-anatomy-developmental-ontology/master/fbbt/releases/
 
 (\*Partial-redirect PURLs allow PURLs of type 302 (redirect) to be created which refer to a directory level portion of a URL.)
 
