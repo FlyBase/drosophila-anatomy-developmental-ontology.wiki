@@ -2,11 +2,11 @@ So you want to edit the DAO:
 
 ## Version control/Continuous Integration
 
-You will need an account on the [anatomy and development ontology SVN](https://sourceforge.net/p/fbbtdv/code/) and a dedicated svn branch ([see repository guide](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Repository-guide)). This should simply be an svn cp of the trunk, which will bring with it both the ontologies dir and the tools directory used for running Jenkins jobs.
+You will need a GitHub account and will need to fork your own copy of the drosophila-anatomy-developmental-ontology to your own account. 
 
-You will also need a [Jenkins](https://heidi.gen.cam.ac.uk:8443/) Job for your new branch. This should be made by cloning the [FBbt_trunk job](https://heidi.gen.cam.ac.uk:8443/view/FBbt_SF/job/FBbt_SF_trunk/) and redirecting the repo checkout to your branch. This job will run a range of tests and roll a variety of OBO and OWL versions every time you commit to the repo.
+You will also need a [Jenkins](https://flybase-vm.pdn.cam.ac.uk/) Job for your fork. This should be made by cloning the [FBbt_GH job](https://flybase-vm.pdn.cam.ac.uk/view/FBbt_GH/job/FBbt_GH/) and redirecting the repo checkout to your forked version of the fbbt repo. This job will run a range of tests and roll a variety of OBO and OWL versions every time you commit to the repo.
 
-The master version of the DAO lives in almost entirely in OBO format in a file called [fbbt-edit.obo](https://svn.code.sf.net/p/fbbtdv/code/fbbt/src/trunk/ontologies/fbbt-edit.obo). For most purposes this should be the only file you edit. However, we do keep a small amount of content in OWL:  A file of GCIs declaring disjointness between anonymous classes, [fbbt-ext.owl](https://svn.code.sf.net/p/fbbtdv/code/fbbt/src/trunk/ontologies/fbbt-ext.owl), is used to add consistency checks.  An additional file of annotation axioms on the ontology ,[fbbt_auth_attrib_licence.owl](https://svn.code.sf.net/p/fbbtdv/code/fbbt/src/trunk/ontologies/fbbt_auth_attrib_licence.owl) contains information about authorship, licensing and attribution. Ontology editors are referred to in this file via their [ORCID](http://orcid.org/). Please add yours to this if you edit the ontology.
+The master version of the DAO lives in almost entirely in OBO format in a file called [fbbt-edit.obo](https://github.com/FlyBase/drosophila-anatomy-developmental-ontology/fbbt/src/ontologies/fbbt-edit.obo). For most purposes this should be the only file that is edited. However, we do keep a small amount of content in OWL:  A file of GCIs declaring disjointness between anonymous classes, [fbbt-ext.owl](https://github.com/FlyBase/drosophila-anatomy-developmental-ontology/fbbt/src/ontologies/fbbt-ext.owl), is used to add consistency checks.  An additional file of annotation axioms on the ontology ,[fbbt_auth_attrib_licence.owl](https://github.com/FlyBase/drosophila-anatomy-developmental-ontology/fbbt/src/ontologies/fbbt_auth_attrib_licence.owl) contains information about authorship, licensing and attribution. Ontology editors are referred to in this file via their [ORCID](http://orcid.org/). Please add yours to this if you edit the ontology.
 
 ## OBO to OWL conversion
 
@@ -18,11 +18,11 @@ OORT and OBO to OWL conversion GUIs can be obtained from the [OWLtools download 
 
 ## ID management
 
-It is essential that you __do not__ re-use existing IDs.  As development often proceeds in parallel branches, you will therefore need an IDspace.  Please use the [IDspace log](https://sourceforge.net/p/fbbtdv/code/HEAD/tree/fbbt/src/trunk/ontologies/ID_space_log) to record this for future reference e.g. 
+It is essential that you __do not__ re-use existing IDs.  As development often proceeds in parallel branches, you will therefore need an IDspace.  Please use the [IDspace log](https://github.com/FlyBase/drosophila-anatomy-developmental-ontology/fbbt/src/ontologies/ID_space_log) to record this for future reference e.g. 
 
-    Ned:FBbt	300000-301000   namespace-id-rule: \* FBbt:\$sequence(8,300000,301000\)$
+    YourName:FBbt	300000-301000   namespace-id-rule: \* FBbt:\$sequence(8,300000,301000\)$
 
-(The namespace ID rule has a format that can be pasted into OBO-Edit.)
+(The namespace ID rule has a format that can be pasted into the OBO-Edit ID manager.)
 
 ## Expressiveness
 
@@ -44,7 +44,7 @@ Add your namespace ID rule, as recorded in the IDspace log,  to the ID managemen
 
 ### Editing in OBO-Edit
 
-For a guide to editing in OE - [please see these slides](https://svn.code.sf.net/p/fbbtdv/code/tutorial/docs/OE_guide.pptx)
+For a guide to editing in OE - [please see these slides]( https://github.com/FlyBase/drosophila-anatomy-developmental-ontology/tutorial/docs/OE_guide.pptx )
 
 ## Editing in Protege
 
@@ -113,7 +113,7 @@ There are no mechanisms for efficient bulk edits to the class hierarchy in Prote
 
 OBO format is very hackable and often the most efficient way to edit the ontology is to do so by hand.
 
-Make sure you have [OBO mode](https://svn.code.sf.net/p/fbbtdv/code/tools/useful_stuff/obo-mode.el) installed.
+Make sure you have [OBO mode](https://github.com/FlyBase/drosophila-anatomy-developmental-ontology/fbbt/src/tools/useful_stuff/obo-mode.el) installed.
 
 ~~~~~{.elisp}
 (load-file "/Users/djs93/elisp/obo-mode.el")
