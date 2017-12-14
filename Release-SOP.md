@@ -1,13 +1,13 @@
-
-The Drosophila anatomy ontology (fbbt) is used here as an example.  Apart from directories, the steps here are identical for fbdv. Releases take advantage of the [Flybase Ontologies Jenkins server](https://heidi.gen.cam.ac.uk:8443/).
+NEEDS UPDATING TO CURRENT PATHS 
+The Drosophila anatomy ontology (fbbt) is used here as an example.  Apart from directories, the steps here are identical for fbdv. Releases take advantage of the [Flybase Ontologies Jenkins server](https://flybase-vm.pdn.cam.ac.uk/).
 
 ## Preparing for a release
 
-Note - releases are always made from the trunk and use the relevant Jenkins job (FBbt\_Jenkins\_trunk)
+Note - releases are always made from the trunk and use the relevant Jenkins job (FBbt\_GH)
 
  Prior to making a release:
  
-1. [Update external ontologies](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/FBbt-import-updates)
+1. [Update external ontologies](https://github.com/FlyBase/drosophila-anatomy-developmental-ontology/wiki/FBbt-import-updates)
 2. Fix anything causing Jenkins to fail.  The cause of a build failure should be apparent from the very chatty console output of the build.
    i. Work through all name and ID changes described in obo\_track\_out.txt. (Note, dropped IDs will cause a build fail with error "Dropped IDs!")
    ii. Are there any name obsolete terms for which no replacement has been suggested?  - Please fix __ALL__ of these
@@ -22,7 +22,7 @@ Note - releases are always made from the trunk and use the relevant Jenkins job 
 
            svn cat -r<number> /path/to/repo/fbbt-edit.obo > /path/to/desktop/fbbt-edit_r<number>.obo
 
-    iii. Compare to the current one in trunk/fbbt-edit.obo, going through every change.
+    iii. Compare to the current one in ontologies/fbbt-edit.obo, going through every change.
 5. [Spell check](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Spell-check)
 6. Manually edit the OBO file to update the header:
      i. data-version should be changed to the current date as YYYY-MM-DD.  If there are 2 releases in a day, append an 'a' to this, a 'b' if there are 3 etc.
