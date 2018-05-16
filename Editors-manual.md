@@ -50,15 +50,15 @@ For more background and details of OBO to OWL translation please see [these slid
 All entities in the DAO have both a meaningless identifier and a human readable label.  Entity IDs follow the [OBO foundry ID standard](http://oboformat.googlecode.com/svn/trunk/doc/obo-syntax.html),  with OBO IDs taking the form (expressed as Perl REGEX).
 
 
-~~~~~~~{.Perl}
+```.Perl
 "$IDP:\d{8}"
-~~~~~
+```
 
 Translated to an OWL URI as
 
-~~~~~~~{.Perl}
+```.Perl
 "http://purl.obolibrary.org/obo/$IDP_\d{8}"
-~~~~~~
+```
 
 Where $DAO is an ID Prefix
 
