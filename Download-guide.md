@@ -11,7 +11,7 @@ We respectfully ask that if you do re-use this ontology as the basis for your ow
 
 The latest version of the ontology is available in various forms at `http://purl.obolibrary.org/obo/fbbt/<filename>`
 
-Dated releases can be found at `http://purl.obolibrary.org/obo/fbbt/<YYYY-MM-DD>/<filename>`
+Dated releases can be found at `http://purl.obolibrary.org/obo/fbbt/releases/<YYYY-MM-DD>/<filename>`
 
 Descriptions of the different versions (artefacts) are available [here](https://github.com/INCATools/ontology-development-kit/blob/master/docs/ReleaseArtefacts.md). Files are provided in owl, obo and json format.
 
